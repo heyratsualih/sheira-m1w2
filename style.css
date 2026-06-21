@@ -1,0 +1,50 @@
+:root {
+    --color-bg: #d3d3d3;
+    --color-lb-h1-h2-h3: #ff0000;
+    --color-bg: #90ee90;
+    --color-bt: #000000;
+
+    --font-sans:sans-serif;
+
+    --space-1: 20px;
+    --space-2: 5rem;
+    --space-3: 1rem;
+    --space-4: 1rem;
+    
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+ padding: 20px;
+ border: 5rem;
+ background-color: lightgray;  
+
+}
+h1{
+    font-family:  sans-serif;
+}
+label{
+    color: red;
+    font-size: medium;
+}
+button{
+    background-color: lightgreen;
+    color: black;
+
+}
+h1,h2,h3{
+    color: red;
+}
+input[type="Email"]{
+    font-family: monospace;
+}
+.card{
+    box-sizing: border-box;
+    width: 100px;
+    padding: 1rem;
+    border: 1px solid lightgreen;
+    margin: 1rem;
+}
